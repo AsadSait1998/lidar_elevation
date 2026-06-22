@@ -1,0 +1,137 @@
+{
+  "source": {
+    "name": "LiDARBC Open LiDAR Data Index",
+    "feature_server": "https://services6.arcgis.com/ubm4tcTYICKBpist/arcgis/rest/services/LiDAR_BC_S3_Public/FeatureServer",
+    "portal": "https://lidar.gov.bc.ca/pages/download-discovery",
+    "catalogue_lidar": "https://catalogue.data.gov.bc.ca/dataset/d08b2795-d192-4377-8056-eccef50296e6",
+    "catalogue_portal": "https://catalogue.data.gov.bc.ca/dataset/cc11fb58-4837-4d6f-b783-95173e040983",
+    "licence": "Open Government Licence - British Columbia"
+  },
+  "query": {
+    "longitude": -115.063,
+    "latitude": 49.504,
+    "preferred_year": 2022
+  },
+  "records": {
+    "pointcloud": [
+      {
+        "OBJECTID": 74270,
+        "filename": "bc_082g055_2_1_2_xyes_6_utm11_2016.laz",
+        "maptile": "082g055_2_1_2",
+        "year": 2016,
+        "projection": "utm11",
+        "density": 6,
+        "classes": "[1, 2, 7]",
+        "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/082/082g/2016/pointcloud/bc_082g055_2_1_2_xyes_6_utm11_2016.laz",
+        "s3RptUrl": "https://nrs.objectstore.gov.bc.ca/gdwuts/metadata/accuracy_rpts/2021/op22bmrs029_summary.pdf",
+        "oper_name": "Kootenay (Purchased LiDAR)",
+        "source_layer": 4
+      },
+      {
+        "OBJECTID": 140758,
+        "filename": "bc_082g055_2_1_2_xyes_8_utm11_2022.laz",
+        "maptile": "082g055_2_1_2",
+        "year": 2022,
+        "projection": "utm11",
+        "density": 8,
+        "classes": "[1,2,7,9]",
+        "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/082/082g/2022/pointcloud/bc_082g055_2_1_2_xyes_8_utm11_2022.laz",
+        "s3RptUrl": "https://nrs.objectstore.gov.bc.ca/gdwuts/metadata/accuracy_rpts/2022/op23bmrs019_summary.pdf",
+        "oper_name": "Kootenay FAIB 2022",
+        "source_layer": 4,
+        "content_length_bytes": 356322850
+      }
+    ],
+    "dsm": [
+      {
+        "OBJECTID": 331,
+        "filename": "bc_082g055_xli1m_utm11_2016_dsm.tif",
+        "maptile": "082g055",
+        "year": 2016,
+        "projection": "utm11",
+        "spacing": "1 metre",
+        "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/082/082g/2016/dsm/bc_082g055_xli1m_utm11_2016_dsm.tif",
+        "oper_name": "Kootenay (Purchased LiDAR)",
+        "source_layer": 3
+      },
+      {
+        "OBJECTID": 820,
+        "filename": "bc_082g055_xli1m_utm11_2022.tif",
+        "maptile": "082g055",
+        "year": 2022,
+        "projection": "utm11",
+        "spacing": "1 metre",
+        "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/082/082g/2022/dsm/bc_082g055_xli1m_utm11_2022.tif",
+        "oper_name": "Kootenay FAIB 2022",
+        "source_layer": 3,
+        "content_length_bytes": 635774102
+      }
+    ],
+    "dem": [
+      {
+        "OBJECTID": 428,
+        "filename": "bc_082g055_xli1m_utm11_2016.tif",
+        "maptile": "082g055",
+        "year": 2016,
+        "projection": "utm11",
+        "spacing": "1 metre",
+        "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/082/082g/2016/dem/bc_082g055_xli1m_utm11_2016.tif",
+        "oper_name": "Kootenay (Purchased LiDAR)",
+        "source_layer": 6
+      },
+      {
+        "OBJECTID": 1905,
+        "filename": "bc_082g055_xli1m_utm11_2022.tif",
+        "maptile": "082g055",
+        "year": 2022,
+        "projection": "utm11",
+        "spacing": "1 metre",
+        "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/082/082g/2022/dem/bc_082g055_xli1m_utm11_2022.tif",
+        "oper_name": "Kootenay FAIB 2022",
+        "source_layer": 6,
+        "content_length_bytes": 629920888
+      }
+    ]
+  },
+  "selected": {
+    "pointcloud": {
+      "OBJECTID": 140758,
+      "filename": "bc_082g055_2_1_2_xyes_8_utm11_2022.laz",
+      "maptile": "082g055_2_1_2",
+      "year": 2022,
+      "projection": "utm11",
+      "density": 8,
+      "classes": "[1,2,7,9]",
+      "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/082/082g/2022/pointcloud/bc_082g055_2_1_2_xyes_8_utm11_2022.laz",
+      "s3RptUrl": "https://nrs.objectstore.gov.bc.ca/gdwuts/metadata/accuracy_rpts/2022/op23bmrs019_summary.pdf",
+      "oper_name": "Kootenay FAIB 2022",
+      "source_layer": 4,
+      "content_length_bytes": 356322850
+    },
+    "dsm": {
+      "OBJECTID": 820,
+      "filename": "bc_082g055_xli1m_utm11_2022.tif",
+      "maptile": "082g055",
+      "year": 2022,
+      "projection": "utm11",
+      "spacing": "1 metre",
+      "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/082/082g/2022/dsm/bc_082g055_xli1m_utm11_2022.tif",
+      "oper_name": "Kootenay FAIB 2022",
+      "source_layer": 3,
+      "content_length_bytes": 635774102
+    },
+    "dem": {
+      "OBJECTID": 1905,
+      "filename": "bc_082g055_xli1m_utm11_2022.tif",
+      "maptile": "082g055",
+      "year": 2022,
+      "projection": "utm11",
+      "spacing": "1 metre",
+      "s3Url": "https://nrs.objectstore.gov.bc.ca/gdwuts/082/082g/2022/dem/bc_082g055_xli1m_utm11_2022.tif",
+      "oper_name": "Kootenay FAIB 2022",
+      "source_layer": 6,
+      "content_length_bytes": 629920888
+    }
+  },
+  "downloads": {}
+}

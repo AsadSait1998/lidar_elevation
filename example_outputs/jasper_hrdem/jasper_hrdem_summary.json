@@ -1,0 +1,58 @@
+﻿{
+  "source": {
+    "stac_item_id": "NRCAN-Jasper_Park_2019_2-1m",
+    "collection": "hrdem-lidar",
+    "stac_item_url": "https://datacube.services.geo.ca/stac/api/collections/hrdem-lidar/items/NRCAN-Jasper_Park_2019_2-1m",
+    "bbox_wgs84": [
+      -118.115,
+      52.825,
+      -118.095,
+      52.84
+    ],
+    "dsm_url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/NRCAN-Jasper_Park_2019_2-1m-dsm.tif",
+    "dtm_url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/NRCAN-Jasper_Park_2019_2-1m-dtm.tif"
+  },
+  "DSM": {
+    "path": "outputs\\lidar_elevation_tool\\example_outputs\\jasper_hrdem\\jasper_hrdem_dsm.tif",
+    "source_url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/NRCAN-Jasper_Park_2019_2-1m-dsm.tif",
+    "crs": "EPSG:3979",
+    "width": 1829,
+    "height": 2013,
+    "valid_pixels": 2869031,
+    "min": 1218.708251953125,
+    "max": 1985.6199951171875,
+    "mean": 1551.39013671875,
+    "pixel_size_x": 1.0,
+    "pixel_size_y": 1.0
+  },
+  "DTM": {
+    "path": "outputs\\lidar_elevation_tool\\example_outputs\\jasper_hrdem\\jasper_hrdem_dtm.tif",
+    "source_url": "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/NRCAN-Jasper_Park_2019_2-1m-dtm.tif",
+    "crs": "EPSG:3979",
+    "width": 1829,
+    "height": 2013,
+    "valid_pixels": 2869031,
+    "min": 1216.343505859375,
+    "max": 1985.215576171875,
+    "mean": 1542.1876220703125,
+    "pixel_size_x": 1.0,
+    "pixel_size_y": 1.0
+  },
+  "DEM": {
+    "path": "outputs\\lidar_elevation_tool\\example_outputs\\jasper_hrdem\\jasper_hrdem_dem.tif",
+    "source_raster": "outputs\\lidar_elevation_tool\\example_outputs\\jasper_hrdem\\jasper_hrdem_dtm.tif",
+    "model": "DEM from DTM"
+  },
+  "DSM_HILLSHADE": {
+    "path": "outputs\\lidar_elevation_tool\\example_outputs\\jasper_hrdem\\jasper_hrdem_dsm_hillshade.tif",
+    "source_raster": "outputs\\lidar_elevation_tool\\example_outputs\\jasper_hrdem\\jasper_hrdem_dsm.tif"
+  },
+  "DTM_HILLSHADE": {
+    "path": "outputs\\lidar_elevation_tool\\example_outputs\\jasper_hrdem\\jasper_hrdem_dtm_hillshade.tif",
+    "source_raster": "outputs\\lidar_elevation_tool\\example_outputs\\jasper_hrdem\\jasper_hrdem_dtm.tif"
+  },
+  "DEM_HILLSHADE": {
+    "path": "outputs\\lidar_elevation_tool\\example_outputs\\jasper_hrdem\\jasper_hrdem_dem_hillshade.tif",
+    "source_raster": "outputs\\lidar_elevation_tool\\example_outputs\\jasper_hrdem\\jasper_hrdem_dem.tif"
+  }
+}
