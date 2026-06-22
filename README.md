@@ -1,6 +1,6 @@
 # LiDAR Elevation Toolkit
 
-Professional Python tools for finding public LiDAR data and producing GIS-ready DSM, DTM, and DEM elevation products.
+Python tools for finding public LiDAR data and producing GIS-ready DSM, DTM, and DEM elevation products.
 
 ## Purpose
 
@@ -124,7 +124,7 @@ site_001_dem_hillshade.tif
 site_001_summary.json
 ```
 
-## New Professional Functionality: Bounds-Based Processing
+## New Functionality: Bounds-Based Processing
 
 The model generator now supports a projected source-CRS processing window:
 
@@ -309,7 +309,7 @@ python -m pytest
 
 The included tests are smoke tests for parser behavior and package wiring. Production deployments should add raster regression tests with known small LAS/LAZ fixtures.
 
-## Professional Expansion Roadmap
+## Expansion Roadmap
 
 Recommended next improvements:
 
